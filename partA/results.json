@@ -1,0 +1,164 @@
+{
+  "gpt2": {
+    "eng": {
+      "n_sent": 997,
+      "total_tokens": 25741,
+      "tok_per_sent": 25.818455366098295,
+      "tok_per_word": 1.2284528013744394,
+      "tok_per_codepoint": 0.20560889499496782,
+      "tok_per_grapheme": 0.20560889499496782,
+      "tok_per_byte": 0.20545135286136165,
+      "total_words": 20954,
+      "total_codepoints": 125194,
+      "total_graphemes": 125194,
+      "total_bytes": 125290
+    },
+    "hin": {
+      "n_sent": 997,
+      "total_tokens": 191828,
+      "tok_per_sent": 192.40521564694083,
+      "tok_per_word": 7.795667899378226,
+      "tok_per_codepoint": 1.5285708593967886,
+      "tok_per_grapheme": 2.3278967040434932,
+      "tok_per_byte": 0.5945574014381354,
+      "total_words": 24607,
+      "total_codepoints": 125495,
+      "total_graphemes": 82404,
+      "total_bytes": 322640
+    },
+    "kan": {
+      "n_sent": 997,
+      "total_tokens": 349772,
+      "tok_per_sent": 350.8244734202608,
+      "tok_per_word": 22.668308489954633,
+      "tok_per_codepoint": 2.654836089837494,
+      "tok_per_grapheme": 4.058762778931733,
+      "tok_per_byte": 0.9786350613304683,
+      "total_words": 15430,
+      "total_codepoints": 131749,
+      "total_graphemes": 86177,
+      "total_bytes": 357408
+    },
+    "tam": {
+      "n_sent": 997,
+      "total_tokens": 397163,
+      "tok_per_sent": 398.358074222668,
+      "tok_per_word": 24.616524110573945,
+      "tok_per_codepoint": 2.7179488934207465,
+      "tok_per_grapheme": 4.204251220002752,
+      "tok_per_byte": 0.9959076718614828,
+      "total_words": 16134,
+      "total_codepoints": 146126,
+      "total_graphemes": 94467,
+      "total_bytes": 398795
+    }
+  },
+  "o200k_base": {
+    "eng": {
+      "n_sent": 997,
+      "total_tokens": 25536,
+      "tok_per_sent": 25.61283851554664,
+      "tok_per_word": 1.2186694664503197,
+      "tok_per_codepoint": 0.20397143633081458,
+      "tok_per_grapheme": 0.20397143633081458,
+      "tok_per_byte": 0.2038151488546572,
+      "total_words": 20954,
+      "total_codepoints": 125194,
+      "total_graphemes": 125194,
+      "total_bytes": 125290
+    },
+    "hin": {
+      "n_sent": 997,
+      "total_tokens": 40240,
+      "tok_per_sent": 40.36108324974925,
+      "tok_per_word": 1.6353070264558864,
+      "tok_per_codepoint": 0.32065022510857005,
+      "tok_per_grapheme": 0.4883258094267269,
+      "tok_per_byte": 0.12472105132655592,
+      "total_words": 24607,
+      "total_codepoints": 125495,
+      "total_graphemes": 82404,
+      "total_bytes": 322640
+    },
+    "kan": {
+      "n_sent": 997,
+      "total_tokens": 51062,
+      "tok_per_sent": 51.21564694082247,
+      "tok_per_word": 3.3092676604018147,
+      "tok_per_codepoint": 0.38757030413893084,
+      "tok_per_grapheme": 0.5925246875616463,
+      "tok_per_byte": 0.14286753514191064,
+      "total_words": 15430,
+      "total_codepoints": 131749,
+      "total_graphemes": 86177,
+      "total_bytes": 357408
+    },
+    "tam": {
+      "n_sent": 997,
+      "total_tokens": 50450,
+      "tok_per_sent": 50.601805416248745,
+      "tok_per_word": 3.126936903433742,
+      "tok_per_codepoint": 0.34524998973488635,
+      "tok_per_grapheme": 0.5340489271385775,
+      "tok_per_byte": 0.1265060996251207,
+      "total_words": 16134,
+      "total_codepoints": 146126,
+      "total_graphemes": 94467,
+      "total_bytes": 398795
+    }
+  },
+  "hf:xlm-roberta-base": {
+    "eng": {
+      "n_sent": 997,
+      "total_tokens": 28995,
+      "tok_per_sent": 29.08224674022066,
+      "tok_per_word": 1.383745346950463,
+      "tok_per_codepoint": 0.23160055593718548,
+      "tok_per_grapheme": 0.23160055593718548,
+      "tok_per_byte": 0.2314230984116849,
+      "total_words": 20954,
+      "total_codepoints": 125194,
+      "total_graphemes": 125194,
+      "total_bytes": 125290
+    },
+    "hin": {
+      "n_sent": 997,
+      "total_tokens": 36634,
+      "tok_per_sent": 36.74423269809428,
+      "tok_per_word": 1.4887633600195067,
+      "tok_per_codepoint": 0.29191601259014305,
+      "tok_per_grapheme": 0.44456579777680694,
+      "tok_per_byte": 0.11354450781056286,
+      "total_words": 24607,
+      "total_codepoints": 125495,
+      "total_graphemes": 82404,
+      "total_bytes": 322640
+    },
+    "kan": {
+      "n_sent": 997,
+      "total_tokens": 39602,
+      "tok_per_sent": 39.72116349047141,
+      "tok_per_word": 2.5665586519766688,
+      "tok_per_codepoint": 0.300586721720848,
+      "tok_per_grapheme": 0.4595425693630551,
+      "tok_per_byte": 0.11080333960068045,
+      "total_words": 15430,
+      "total_codepoints": 131749,
+      "total_graphemes": 86177,
+      "total_bytes": 357408
+    },
+    "tam": {
+      "n_sent": 997,
+      "total_tokens": 39088,
+      "tok_per_sent": 39.20561685055166,
+      "tok_per_word": 2.422709805379943,
+      "tok_per_codepoint": 0.2674951753965756,
+      "tok_per_grapheme": 0.41377412218023224,
+      "tok_per_byte": 0.09801527100389924,
+      "total_words": 16134,
+      "total_codepoints": 146126,
+      "total_graphemes": 94467,
+      "total_bytes": 398795
+    }
+  }
+}
